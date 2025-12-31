@@ -19,8 +19,8 @@ This project helps users manage daily tasks efficiently by adding, completing, a
 
 ## 📂 Project Structure
 
-TO-DO/
-│
-├── index.html # Main HTML file
-├── style.css # Styling file
-└── script.js # JavaScript logic
+TO-DO list: 
+
+index.html # Main HTML file
+style.css # Styling file
+script.js # JavaScript logic
